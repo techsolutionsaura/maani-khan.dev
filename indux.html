@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maani Khan | UX/UI Designer & Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="loader">
+                <div class="loader-circle"></div>
+                <div class="loader-circle"></div>
+                <div class="loader-circle"></div>
+            </div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <div class="float-circle circle-1"></div>
+        <div class="float-circle circle-2"></div>
+        <div class="float-circle circle-3"></div>
+        <div class="float-circle circle-4"></div>
+    </div>
+
+
+    <!-- CV Download Panel -->
+    <div class="cv-panel">
+        <button class="cv-trigger">
+            <i class="fas fa-file-alt"></i>
+            <span>CV</span>
+        </button>
+        <div class="cv-options-panel">
+            <div class="cv-header">
+                <h4>Download CV</h4>
+                <i class="fas fa-times close-cv"></i>
+            </div>
+            <div class="cv-formats">
+                <button class="format-btn pdf-format" data-format="pdf">
+                    <i class="fas fa-file-pdf"></i>
+                    <div>
+                        <strong>PDF Format</strong>
+                        <small>High quality print version</small>
+                    </div>
+                </button>
+                <button class="format-btn doc-format" data-format="doc">
+                    <i class="fas fa-file-word"></i>
+                    <div>
+                        <strong>DOC Format</strong>
+                        <small>Editable version</small>
+                    </div>
+                </button>
+            </div>
+            <div class="share-section">
+                <h5>Share CV</h5>
+                <div class="share-buttons">
+                    <button class="share-btn whatsapp" data-platform="whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </button>
+                    <button class="share-btn email" data-platform="email">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </button>
+                    <button class="share-btn linkedin" data-platform="linkedin">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </button>
+                </div>
+            </div>
+            <div class="cv-stats">
+                <div class="stat">
+                    <span class="stat-number">245</span>
+                    <span class="stat-label">Downloads</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">78</span>
+                    <span class="stat-label">Shares</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Left Navigation Panel -->
+        <div class="left-panel">
+            <div class="profile-card">
+                <div class="profile-image">
+                    <img src="assets/images/MaaniKhan.jpeg" alt="Maani Khan">
+                    <div class="online-status"></div>
+                    <div class="profile-badge">PRO</div>
+                </div>
+                
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="first-name">Maani</span>
+                        <span class="last-name">Khan</span>
+                    </h1>
+                    
+                    <div class="typing-container">
+                        <div class="typing-wrapper">
+                            <span class="typed-text" id="typed-text"></span>
+                            <span class="cursor"></span>
+                        </div>
+                        <div class="typing-subtext">
+                            <span class="typing-label">Expert in:</span>
+                            <div class="skill-tags">
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Figma</span>
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">AWS</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item animate-slide-up" style="--delay: 0.1s">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Multan, Pakistan</span>
+                            </div>
+                        </div>
+                        <div class="contact-item animate-slide-up" style="--delay: 0.2s">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <span class="contact-label">WhatsApp</span>
+                                <span class="contact-value">+966 535142076</span>
+                            </div>
+                        </div>
+                        <div class="contact-item animate-slide-up" style="--delay: 0.3s">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <span class="contact-label">LinkedIn</span>
+                                <a href="#" class="contact-value">linkedin.com/maani_dev</a>
+                            </div>
+                        </div>
+                        <div class="contact-item animate-slide-up" style="--delay: 0.4s">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:info@maanikhan.dev" class="contact-value">info@maanikhan.dev</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years Exp</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">120+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="main-navigation">
+                <ul>
+                    <li>
+                        <a href="#profile" class="nav-item active" data-section="profile">
+                            <div class="nav-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span class="nav-text">Profile</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#experience" class="nav-item" data-section="experience">
+                            <div class="nav-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <span class="nav-text">Experience</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#projects" class="nav-item" data-section="projects">
+                            <div class="nav-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <span class="nav-text">Projects</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="nav-item" data-section="contact">
+                            <div class="nav-icon">
+                                <i class="fas fa-envelope-open"></i>
+                            </div>
+                            <span class="nav-text">Contact</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#team" class="nav-item" data-section="team">
+                            <div class="nav-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <span class="nav-text">Team</span>
+                            <span class="nav-indicator"></span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#chat" class="nav-item" data-section="chat">
+                            <div class="nav-icon">
+                                <i class="fas fa-comment-dots"></i>
+                            </div>
+                            <span class="nav-text">Live Chat</span>
+                            <span class="nav-indicator"></span>
+                            <span class="live-badge">LIVE</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <pan class="logo-text">MK</pan>
+                        <pan class="logo-subtext">Portfolio</span>
+                    </div>
+                    <p class="copyright">&copy; 2025 Maani Khan. All rights reserved.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" data-tooltip="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" data-tooltip="Dribbble">
+                            <i class="fab fa-dribbble"></i>
+                        </a>
+                        <a href="#" class="social-link" data-tooltip="Behance">
+                            <i class="fab fa-behance"></i>
+                        </a>
+                        <a href="#" class="social-link" data-tooltip="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        <!-- Right Content Panel -->
+        <div class="right-panel">
+            <!-- Profile Section -->
+            <section id="profile" class="content-section active">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2><i class="fas fa-user-circle"></i> Professional Profile</h2>
+                        <p class="section-subtitle">Get to know me better</p>
+                    </div>
+                    <div class="section-indicator">
+                        <span class="indicator-dot"></span>
+                        <span class="indicator-text">Active</span>
+                    </div>
+                </div>
+                
+                <div class="section-content animate-fade-in">
+                    <div class="profile-grid">
+                        <div class="profile-summary">
+                            <div class="summary-card">
+                                <h3><i class="fas fa-star"></i> About Me</h3>
+                                <p>Innovative UX/UI Designer and Full-Stack Developer with 5+ years of experience creating exceptional digital experiences. Passionate about blending aesthetics with functionality.</p>
+                                <div class="summary-stats">
+                                    <div class="summary-stat">
+                                        <span class="stat-value">98%</span>
+                                        <span class="stat-label">Client Satisfaction</span>
+                                    </div>
+                                    <div class="summary-stat">
+                                        <span class="stat-value">24/7</span>
+                                        <span class="stat-label">Support</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="expertise-card">
+                                <h3><i class="fas fa-bullseye"></i> Core Expertise</h3>
+                                <div class="expertise-list">
+                                    <div class="expertise-item">
+                                        <div class="expertise-icon">
+                                            <i class="fas fa-paint-brush"></i>
+                                        </div>
+                                        <div class="expertise-content">
+                                            <h4>UX/UI Design</h4>
+                                            <p>User-centered design, wireframing, prototyping</p>
+                                            <div class="expertise-level">
+                                                <div class="level-bar" style="width: 95%"></div>
+                                                <span>95%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="expertise-item">
+                                        <div class="expertise-icon">
+                                            <i class="fas fa-code"></i>
+                                        </div>
+                                        <div class="expertise-content">
+                                            <h4>Web Development</h4>
+                                            <p>Full-stack development with modern frameworks</p>
+                                            <div class="expertise-level">
+                                                <div class="level-bar" style="width: 92%"></div>
+                                                <span>92%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="expertise-item">
+                                        <div class="expertise-icon">
+                                            <i class="fas fa-shield-alt"></i>
+                                        </div>
+                                        <div class="expertise-content">
+                                            <h4>Cyber Security</h4>
+                                            <p>Security protocols, penetration testing</p>
+                                            <div class="expertise-level">
+                                                <div class="level-bar" style="width: 88%"></div>
+                                                <span>88%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="cv-preview-card">
+                            <div class="cv-header">
+                                <h3><i class="fas fa-file-contract"></i> CV Preview</h3>
+                                <button class="view-full-cv">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    View Full
+                                </button>
+                            </div>
+                            <div class="cv-preview-content">
+                                <div class="cv-personal">
+                                    <div class="cv-avatar">
+                                        <img src="assets/images/MaaniKhan2.jpg" alt="Maani Khan">
+                                    </div>
+                                    <div class="cv-info">
+                                        <h4>Maani Khan</h4>
+                                        <p class="cv-title">Senior UX/UI Designer & Developer</p>
+                                        <div class="cv-contacts">
+                                            <span><i class="fas fa-map-marker-alt"></i> Multan, PK</span>
+                                            <span><i class="fas fa-phone"></i> +966 535142076</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cv-highlights">
+                                    <div class="highlight">
+                                        <i class="fas fa-award"></i>
+                                        <div>
+                                            <strong>5+ Awards</strong>
+                                            <small>Design Excellence</small>
+                                        </div>
+                                    </div>
+                                    <div class="highlight">
+                                        <i class="fas fa-project-diagram"></i>
+                                        <div>
+                                            <strong>120+ Projects</strong>
+                                            <small>Completed</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="cv-download-cta">
+                                    <p>Download complete CV for detailed experience</p>
+                                    <button class="download-cv-btn">
+                                        <i class="fas fa-download"></i>
+                                        Download CV
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experience" class="content-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2><i class="fas fa-briefcase"></i> Experience & Education</h2>
+                        <p class="section-subtitle">Professional journey and qualifications</p>
+                    </div>
+                    <div class="timeline-toggle">
+                        <span class="toggle-label">Timeline View</span>
+                        <label class="switch">
+                            <input type="checkbox" id="timelineToggle">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="section-content animate-fade-in">
+                    <!-- Education Timeline -->
+                    <div class="timeline-section">
+                        <h3 class="timeline-title">
+                            <i class="fas fa-graduation-cap"></i>
+                            Education
+                        </h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <div class="marker-dot"></div>
+                                    <div class="marker-line"></div>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <img src="assets/images/Nust.png" alt="NUST" class="timeline-logo">
+                                        <div>
+                                            <h4>BS Cyber Security</h4>
+                                            <p class="timeline-subtitle">National University of Sciences & Technology</p>
+                                        </div>
+                                        <span class="timeline-date">2018 - 2022</span>
+                                    </div>
+                                    <div class="timeline-body">
+                                        <p>Graduated with Honors. Focused on network security, cryptography, and ethical hacking. Completed thesis on "Advanced Threat Detection Systems".</p>
+                                        <div class="achievements">
+                                            <span class="achievement-tag">GPA: 3.8/4.0</span>
+                                            <span class="achievement-tag">Dean's List</span>
+                                            <span class="achievement-tag">Research Scholar</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker">
+                                    <div class="marker-dot"></div>
+                                    <div class="marker-line"></div>
+                                </div>
+                                <div class="timeline-content">
+                                    <div class="timeline-header">
+                                        <img src="assets/images/Google (1).jpg" alt="Google" class="timeline-logo">
+                                        <div>
+                                            <h4>Google UX Design Certificate</h4>
+                                            <p class="timeline-subtitle">Google Career Certificates</p>
+                                        </div>
+                                        <span class="timeline-date">2023</span>
+                                    </div>
+                                    <div class="timeline-body">
+                                        <p>Specialized certification in user experience design, covering user research, wireframing, prototyping, and usability testing.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professional Experience -->
+                    <div class="experience-grid">
+                        <div class="experience-card">
+                            <div class="exp-header">
+                                <div class="company-logo">
+                                    <img src="assets/images/Style Textile.jpg" alt="Style Textile">
+                                </div>
+                                <div class="exp-info">
+                                    <h4>IT Department Intern</h4>
+                                    <p class="company-name">Style Textile Limited</p>
+                                    <span class="exp-date">Jun 2021 - Aug 2021</span>
+                                </div>
+                                <div class="exp-badge">Internship</div>
+                            </div>
+                            <div class="exp-body">
+                                <p>Managed network infrastructure and provided IT support. Implemented security protocols reducing system vulnerabilities by 30%.</p>
+                                <div class="exp-skills">
+                                    <span class="skill-tag">Network Management</span>
+                                    <span class="skill-tag">System Admin</span>
+                                    <span class="skill-tag">Security</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="experience-card">
+                            <div class="exp-header">
+                                <div class="company-logo">
+                                    <img src="assets/images/toyota.png" alt="Toyota">
+                                </div>
+                                <div class="exp-info">
+                                    <h4>Software Specialist</h4>
+                                    <p class="company-name">Toyota Islamabad</p>
+                                    <span class="exp-date">Sep 2021 - Dec 2021</span>
+                                </div>
+                                <div class="exp-badge">Contract</div>
+                            </div>
+                            <div class="exp-body">
+                                <p>Developed dashboard protocols and software mechanisms. Improved system efficiency by 40% through optimized algorithms.</p>
+                                <div class="exp-skills">
+                                    <span class="skill-tag">Dashboard Design</span>
+                                    <span class="skill-tag">Protocol Dev</span>
+                                    <span class="skill-tag">Optimization</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="experience-card">
+                            <div class="exp-header">
+                                <div class="company-logo">
+                                    <img src="assets/images/Cisco.jpg" alt="Cisco">
+                                </div>
+                                <div class="exp-info">
+                                    <h4>Networking Specialist</h4>
+                                    <p class="company-name">Cisco Pakistan</p>
+                                    <span class="exp-date">Jan 2022 - Jun 2022</span>
+                                </div>
+                                <div class="exp-badge">Full-time</div>
+                            </div>
+                            <div class="exp-body">
+                                <p>Configured enterprise networks and implemented security measures. Reduced network downtime by 25% through proactive monitoring.</p>
+                                <div class="exp-skills">
+                                    <span class="skill-tag">Cisco Systems</span>
+                                    <span class="skill-tag">Network Security</span>
+                                    <span class="skill-tag">Troubleshooting</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Freelancing Platforms -->
+                    <div class="freelance-section">
+                        <h3><i class="fas fa-laptop-house"></i> Freelance Platforms</h3>
+                        <div class="platforms-grid">
+                            <div class="platform-card upwork">
+                                <div class="platform-icon">
+                                    <img src="assets/images/upwork.png" alt="Upwork">
+                                </div>
+                                <div class="platform-info">
+                                    <h4>Upwork</h4>
+                                    <p class="platform-status">Top Rated Plus</p>
+                                    <div class="platform-stats">
+                                        <div class="stat">
+                                            <strong>4.9</strong>
+                                            <span>Rating</span>
+                                        </div>
+                                        <div class="stat">
+                                            <strong>85</strong>
+                                            <span>Jobs</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="platform-card fiverr">
+                                <div class="platform-icon">
+                                    <img src="assets/images/fiverr.png" alt="Fiverr">
+                                </div>
+                                <div class="platform-info">
+                                    <h4>Fiverr</h4>
+                                    <p class="platform-status">Level 2 Seller</p>
+                                    <div class="platform-stats">
+                                        <div class="stat">
+                                            <strong>5.0</strong>
+                                            <span>Rating</span>
+                                        </div>
+                                        <div class="stat">
+                                            <strong>120+</strong>
+                                            <span>Orders</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="platform-card freelance">
+                                <div class="platform-icon">
+                                    <img src="assets/images/freelance.png" alt="Freelancer">
+                                </div>
+                                <div class="platform-info">
+                                    <h4>Freelancer</h4>
+                                    <p class="platform-status">Preferred</p>
+                                    <div class="platform-stats">
+                                        <div class="stat">
+                                            <strong>4.8</strong>
+                                            <span>Rating</span>
+                                        </div>
+                                        <div class="stat">
+                                            <strong>45</strong>
+                                            <span>Projects</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Technical Skills -->
+                    <div class="skills-section">
+                        <h3><i class="fas fa-tools"></i> Technical Stack</h3>
+                        <div class="skills-category">
+                            <h4>Development</h4>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-react"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <span class="skill-name">React.js</span>
+                                        <div class="skill-level">
+                                            <div class="level-bar" style="width: 95%"></div>
+                                            <span>95%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-node-js"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <span class="skill-name">Node.js</span>
+                                        <div class="skill-level">
+                                            <div class="level-bar" style="width: 90%"></div>
+                                            <span>90%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-python"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <span class="skill-name">Python</span>
+                                        <div class="skill-level">
+                                            <div class="level-bar" style="width: 85%"></div>
+                                            <span>85%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h4>Design & Tools</h4>
+                            <div class="tools-grid">
+                                <div class="tool-card">
+                                    <div class="tool-icon">
+                                        <i class="fab fa-figma"></i>
+                                    </div>
+                                    <div class="tool-info">
+                                        <strong>Figma</strong>
+                                        <small>Prototyping & Design</small>
+                                    </div>
+                                </div>
+                                <div class="tool-card">
+                                    <div class="tool-icon">
+                                        <i class="fas fa-cloud"></i>
+                                    </div>
+                                    <div class="tool-info">
+                                        <strong>AWS</strong>
+                                        <small>Cloud Services</small>
+                                    </div>
+                                </div>
+                                <div class="tool-card">
+                                    <div class="tool-icon">
+                                        <i class="fas fa-terminal"></i>
+                                    </div>
+                                    <div class="tool-info">
+                                        <strong>Kali Linux</strong>
+                                        <small>Security Testing</small>
+                                    </div>
+                                </div>
+                                <div class="tool-card">
+                                    <div class="tool-icon">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <div class="tool-info">
+                                        <strong>VS Code</strong>
+                                        <small>Development</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="content-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2><i class="fas fa-rocket"></i> Featured Projects</h2>
+                        <p class="section-subtitle">Showcasing excellence in design & development</p>
+                    </div>
+                    <div class="project-filter">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="design">Design</button>
+                        <button class="filter-btn" data-filter="development">Development</button>
+                        <button class="filter-btn" data-filter="security">Security</button>
+                    </div>
+                </div>
+                
+                <div class="section-content animate-fade-in">
+                    <div class="projects-grid">
+                        <div class="project-card" data-category="design">
+                            <div class="project-image">
+                                <div class="project-overlay">
+                                    <button class="project-view">View Case Study</button>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Flowstate">
+                            </div>
+                            <div class="project-content">
+                                <div class="project-header">
+                                    <h3>Flowstate Web App</h3>
+                                    <span class="project-tag">UX/UI Design</span>
+                                </div>
+                                <p class="project-desc">Redesigned e-commerce platform with focus on mobile-first experience and seamless navigation.</p>
+                                <div class="project-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-chart-line"></i>
+                                        <span>+20% Conversion</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-clock"></i>
+                                        <span>3 Months</span>
+                                    </div>
+                                </div>
+                                <div class="project-tech">
+                                    <span>Figma</span>
+                                    <span>React</span>
+                                    <span>Node.js</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card" data-category="development">
+                            <div class="project-image">
+                                <div class="project-overlay">
+                                    <button class="project-view">View Demo</button>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Banking System">
+                            </div>
+                            <div class="project-content">
+                                <div class="project-header">
+                                    <h3>Secure Banking System</h3>
+                                    <span class="project-tag">Full Stack</span>
+                                </div>
+                                <p class="project-desc">Enterprise banking solution with multi-layer security and real-time transaction processing.</p>
+                                <div class="project-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>+40% Security</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-users"></i>
+                                        <span>50K+ Users</span>
+                                    </div>
+                                </div>
+                                <div class="project-tech">
+                                    <span>Java</span>
+                                    <span>Spring Boot</span>
+                                    <span>AWS</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-card" data-category="security">
+                            <div class="project-image">
+                                <div class="project-overlay">
+                                    <button class="project-view">View Details</button>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Security Platform">
+                            </div>
+                            <div class="project-content">
+                                <div class="project-header">
+                                    <h3>Threat Detection AI</h3>
+                                    <span class="project-tag">Cyber Security</span>
+                                </div>
+                                <p class="project-desc">AI-powered threat detection system with real-time monitoring and automated response.</p>
+                                <div class="project-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-bolt"></i>
+                                        <span>Real-time</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-percentage"></i>
+                                        <span>99.8% Accuracy</span>
+                                    </div>
+                                </div>
+                                <div class="project-tech">
+                                    <span>Python</span>
+                                    <span>TensorFlow</span>
+                                    <span>Kali Linux</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="content-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2><i class="fas fa-envelope-open"></i> Get In Touch</h2>
+                        <p class="section-subtitle">Let's create something amazing together</p>
+                    </div>
+                    <div class="contact-stats">
+                        <div class="contact-stat">
+                            <i class="fas fa-clock"></i>
+                            <span>24h Response Time</span>
+                        </div>
+                        <div class="contact-stat">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-content animate-fade-in">
+                    <div class="contact-container">
+                        <div class="contact-form-wrapper">
+                            <form class="contact-form" id="contactForm">
+                                <div class="form-group">
+                                    <label for="name">
+                                        <i class="fas fa-user"></i>
+                                        Full Name
+                                    </label>
+                                    <input type="text" id="name" placeholder="Enter your name" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">
+                                        <i class="fas fa-envelope"></i>
+                                        Email Address
+                                    </label>
+                                    <input type="email" id="email" placeholder="Enter your email" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="project">
+                                        <i class="fas fa-briefcase"></i>
+                                        Project Type
+                                    </label>
+                                    <select id="project">
+                                        <option value="">Select project type</option>
+                                        <option value="design">UX/UI Design</option>
+                                        <option value="web">Web Development</option>
+                                        <option value="mobile">Mobile App</option>
+                                        <option value="security">Security Audit</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="budget">
+                                        <i class="fas fa-dollar-sign"></i>
+                                        Budget Range
+                                    </label>
+                                    <div class="budget-slider">
+                                        <input type="range" id="budget" min="500" max="10000" step="500" value="2500">
+                                        <div class="budget-value">
+                                            <span id="budgetDisplay">$2,500</span>
+                                            <small>Project Budget</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message">
+                                        <i class="fas fa-comment"></i>
+                                        Project Details
+                                    </label>
+                                    <textarea id="message" placeholder="Describe your project requirements..." rows="4"></textarea>
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="submit" class="submit-btn">
+                                        <i class="fas fa-paper-plane"></i>
+                                        Send Message
+                                    </button>
+                                    <div class="file-upload">
+                                        <input type="file" id="file" accept=".pdf,.doc,.jpg,.png">
+                                        <label for="file">
+                                            <i class="fas fa-paperclip"></i>
+                                            Attach Files
+                                        </label>
+                                    </div>
+                                </div>
+                            </form>
+                            
+                            <div class="form-response" id="formResponse"></div>
+                        </div>
+                        
+                        <div class="contact-info-sidebar">
+                            <div class="info-card">
+                                <h4><i class="fas fa-headset"></i> Quick Support</h4>
+                                <div class="support-options">
+                                    <button class="support-btn">
+                                        <i class="fab fa-whatsapp"></i>
+                                        WhatsApp Chat
+                                    </button>
+                                    <button class="support-btn">
+                                        <i class="fas fa-phone"></i>
+                                        Schedule Call
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="info-card">
+                                <h4><i class="fas fa-clock"></i> Availability</h4>
+                                <div class="availability">
+                                    <div class="time-slot">
+                                        <span class="day">Mon - Fri</span>
+                                        <span class="hours">9:00 AM - 6:00 PM</span>
+                                    </div>
+                                    <div class="time-slot">
+                                        <span class="day">Saturday</span>
+                                        <span class="hours">10:00 AM - 4:00 PM</span>
+                                    </div>
+                                    <div class="time-slot">
+                                        <span class="day">Response Time</span>
+                                        <span class="hours highlight">Within 2 hours</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="info-card">
+                                <h4><i class="fas fa-map-marker-alt"></i> Location</h4>
+                                <div class="location-info">
+                                    <div class="map-placeholder">
+                                        <i class="fas fa-map"></i>
+                                        <span>Multan, Pakistan</span>
+                                    </div>
+                                    <p>Working remotely with clients worldwide</p>
+                                    <div class="timezone">
+                                        <i class="fas fa-globe"></i>
+                                        <span>GMT+5 (Pakistan Standard Time)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team Section -->
+            <section id="team" class="content-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2><i class="fas fa-users"></i> Our Dream Team</h2>
+                        <p class="section-subtitle">Meet the experts behind the magic</p>
+                    </div>
+                    <div class="team-stats">
+                        <div class="team-stat">
+                            <strong>3</strong>
+                            <span>Experts</span>
+                        </div>
+                        <div class="team-stat">
+                            <strong>5+</strong>
+                            <span>Years Combined</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-content animate-fade-in">
+                    <div class="team-grid">
+                        <div class="team-member-card">
+                            <div class="member-header">
+                                <div class="member-image">
+                                    <img src="assets/images/MaaniKhan2.jpg" alt="Maani Khan">
+                                    <div class="member-status founder">Founder</div>
+                                </div>
+                                <div class="member-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                            <div class="member-body">
+                                <h3 class="member-name">Maani Khan</h3>
+                                <p class="member-role">Lead UX/UI Designer & Full-Stack Developer</p>
+                                <div class="member-skills">
+                                    <span class="skill-badge">UX Research</span>
+                                    <span class="skill-badge">React.js</span>
+                                    <span class="skill-badge">Cybersecurity</span>
+                                </div>
+                                <p class="member-bio">5+ years creating exceptional digital experiences. Specializes in blending aesthetics with functionality.</p>
+                                <div class="member-stats">
+                                    <div class="stat">
+                                        <strong>120+</strong>
+                                        <span>Projects</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>98%</strong>
+                                        <span>Satisfaction</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="team-member-card">
+                            <div class="member-header">
+                                <div class="member-image">
+                                    <img src="assets/images/Maha Balouch.png" alt="Maha Balouch">
+                                    <div class="member-status designer">Designer</div>
+                                </div>
+                                <div class="member-social">
+                                    <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="member-body">
+                                <h3 class="member-name">Maha Balouch</h3>
+                                <p class="member-role">Creative Designer & Content Writer</p>
+                                <div class="member-skills">
+                                    <span class="skill-badge">Branding</span>
+                                    <span class="skill-badge">Illustration</span>
+                                    <span class="skill-badge">Content Strategy</span>
+                                </div>
+                                <p class="member-bio">Transforming ideas into visual stories. Expert in branding, digital content creation, and user experience design.</p>
+                                <div class="member-stats">
+                                    <div class="stat">
+                                        <strong>4.9</strong>
+                                        <span>Client Rating</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>200+</strong>
+                                        <span>Designs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="team-member-card">
+                            <div class="member-header">
+                                <div class="member-image">
+                                    <img src="assets/images/R.Zahra.jpg" alt="R. Zahra">
+                                    <div class="member-status tester">Tester</div>
+                                </div>
+                                <div class="member-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="social-link"><i class="fas fa-blog"></i></a>
+                                </div>
+                            </div>
+                            <div class="member-body">
+                                <h3 class="member-name">R. Zahra</h3>
+                                <p class="member-role">QA Specialist & Creative Strategist</p>
+                                <div class="member-skills">
+                                    <span class="skill-badge">Testing</span>
+                                    <span class="skill-badge">Strategy</span>
+                                    <span class="skill-badge">Innovation</span>
+                                </div>
+                                <p class="member-bio">Ensuring flawless digital experiences through rigorous testing and innovative problem-solving approaches.</p>
+                                <div class="member-stats">
+                                    <div class="stat">
+                                        <strong>99.8%</strong>
+                                        <span>Bug Free</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>50+</strong>
+                                        <span>Projects Tested</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Live Chat Section -->
+            <section id="chat" class="content-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2><i class="fas fa-comment-dots"></i> Live Chat Support</h2>
+                        <p class="section-subtitle">Instant assistance available 24/7</p>
+                    </div>
+                    <div class="chat-status">
+                        <div class="status-indicator">
+                            <div class="dot online"></div>
+                            <span>Online Now</span>
+                        </div>
+                        <div class="response-time">
+                            <i class="fas fa-bolt"></i>
+                            <span>Avg. Response: 2min</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-content animate-fade-in">
+                    <div class="chat-container">
+                        <div class="chat-header">
+                            <div class="chat-agent">
+                                <div class="agent-avatar">
+                                    <img src="assets/images/MaaniKhan2.jpg" alt="Maani">
+                                </div>
+                                <div class="agent-info">
+                                    <h4>Maani (You)</h4>
+                                    <p class="agent-status">Typically replies instantly</p>
+                                </div>
+                            </div>
+                            <div class="chat-actions">
+                                <button class="chat-action-btn" title="Clear Chat">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                                <button class="chat-action-btn" title="Download Chat">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="chat-messages" id="chatMessages">
+                            <div class="message-group">
+                                <div class="message bot">
+                                    <div class="message-content">
+                                        <div class="message-sender">
+                                            <strong>AI Assistant</strong>
+                                            <span class="message-time">10:00 AM</span>
+                                        </div>
+                                        <p class="message-text">Hello! I'm Maani's AI assistant. How can I help you today? Feel free to ask about services, availability, or project inquiries.</p>
+                                        <div class="quick-replies">
+                                            <button class="quick-reply" data-reply="services">What services do you offer?</button>
+                                            <button class="quick-reply" data-reply="availability">Are you available for new projects?</button>
+                                            <button class="quick-reply" data-reply="portfolio">Can I see your portfolio?</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="chat-input-area">
+                            <div class="chat-tools">
+                                <button class="tool-btn" title="Attach File">
+                                    <i class="fas fa-paperclip"></i>
+                                </button>
+                                <button class="tool-btn" title="Send Email">
+                                    <i class="fas fa-envelope"></i>
+                                </button>
+                                <button class="tool-btn" title="Schedule Call">
+                                    <i class="fas fa-phone"></i>
+                                </button>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="text" 
+                                       id="chatInput" 
+                                       placeholder="Type your message here..." 
+                                       autocomplete="off">
+                                <button id="sendMessage" class="send-btn">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                            <div class="chat-suggestions">
+                                <span class="suggestion-label">Quick suggestions:</span>
+                                <button class="suggestion-btn" data-suggestion="pricing">Pricing details</button>
+                                <button class="suggestion-btn" data-suggestion="timeline">Project timeline</button>
+                                <button class="suggestion-btn" data-suggestion="contact">Contact information</button>
+                            </div>
+                        </div>
+                        
+                        <div class="chat-footer">
+                            <div class="typing-indicator" id="typingIndicator">
+                                <span class="typing-dots">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </span>
+                                <span class="typing-text">AI Assistant is typing...</span>
+                            </div>
+                            <div class="chat-stats">
+                                <span><i class="fas fa-history"></i> Chat history saved</span>
+                                <span><i class="fas fa-shield-alt"></i> Secure connection</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="notification-toast" id="notificationToast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span class="toast-message"></span>
+        </div>
+        <button class="toast-close">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
